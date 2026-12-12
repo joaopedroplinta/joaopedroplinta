@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=const+joao+%3D+new+Desenvolvedor(%22Laravel%22%2C+%22React%22)%3B;joao.entrega(%22Plana%22%2C+%22OficinaFlow%22%2C+%22Hackathon+IFPR%22)%3B;joao.pesquisa(%22monitoramento+de+VNF%22)%3B+%2F%2F+TCC;joao.compara(%22eBPF%22%2C+%22sysstat%22%2C+%22Prometheus%22)%3B;joao.procura(%22a+pr%C3%B3xima+vaga%22)%3B)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=const+joao+%3D+new+Desenvolvedor(%22Laravel%22%2C+%22React%22)%3B;joao.entrega(%22Plana%22%2C+%22OficinaFlow%22%2C+%22Hackathon+IFPR%22)%3B;joao.pesquisa(%22monitoramento+de+VNF%22)%3B+%2F%2F+TCC;joao.compara(%22eBPF%22%2C+%22sysstat%22%2C+%22Prometheus%22)%3B;joao.procura(%22a+pr%C3%B3xima+vaga%22)%3B)](https://joaoplintaportfolio.dev/)
 
 </div>
 
@@ -42,7 +42,7 @@
   ],
   "tcc": "Monitoramento de VNF com eBPF, polling via /proc e métricas Prometheus",
   "em_producao": ["Plana", "OficinaFlow", "Hackathon IFPR"],
-  "curiosidade": "O bug sempre está no último lugar que você procura"
+  "curiosidade": "Tenho uma tatuagem de pinguim 🐧"
 }
 ```
 
@@ -64,6 +64,8 @@
 [![OficinaFlow](https://github-readme-stats-ten-weld-86.vercel.app/api/pin/?username=joaopedroplinta&repo=oficinaflow&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_radius=10&locale=pt-br)](https://github.com/joaopedroplinta/oficinaflow)
 [![Orquestrador CLI](https://github-readme-stats-ten-weld-86.vercel.app/api/pin/?username=joaopedroplinta&repo=orquestrador-cli&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_radius=10&locale=pt-br)](https://github.com/joaopedroplinta/orquestrador-cli)
 
+<!-- <sub>No ar: <a href="https://www.planaapp.com.br">Plana</a> · <a href="https://hackathon-ifpr-production.up.railway.app/">Hackathon IFPR</a></sub> -->
+
 </div>
 
 <br/>
@@ -84,7 +86,7 @@
 
 **Aplicações e APIs**
 
-![PHP, Laravel, Node.js, Express, Java, Spring, Python, FastAPI e C++](https://skillicons.dev/icons?i=php,laravel,nodejs,express,java,spring,py,fastapi,cpp&theme=dark&perline=9)
+![PHP, Laravel e Node.js](https://skillicons.dev/icons?i=php,laravel,nodejs&theme=dark&perline=9)
 
 <br/>
 
@@ -98,7 +100,7 @@
 
 ![Docker, Kubernetes, Linux, GitHub Actions, Jenkins, Prometheus e Vercel](https://skillicons.dev/icons?i=docker,kubernetes,linux,githubactions,jenkins,prometheus,vercel&theme=dark&perline=9)
 
-<sub>E ainda Inertia.js, eBPF, Railway, Render e Git.</sub>
+<sub>E ainda Inertia.js, eBPF, Railway, Render e Git. Também uso Python, Java e C++.</sub>
 
 </div>
 
@@ -119,7 +121,7 @@
 
 <div align="center">
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=joaopedroplinta&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=ff6b6b&currStreakLabel=58a6ff&border_radius=10&locale=pt_BR"/>
+<img width="70%" src="https://github-readme-streak-stats-alpha-lemon-43.vercel.app/?user=joaopedroplinta&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=ff6b6b&currStreakLabel=58a6ff&border_radius=10&locale=pt_BR"/>
 
 </div>
 
@@ -140,7 +142,7 @@
 <div align="center">
 
 <p align="center">
-<code>PING joaoplintaportfolio.dev (216.198.79.1): 56(84) bytes de data.</code><br/>
+<code>PING joaoplintaportfolio.dev (216.198.79.1): 56(84) bytes de dados.</code><br/>
 <code>64 bytes: seq=0 ttl=64 tempo=instante ✓</code>
 </p>
 
